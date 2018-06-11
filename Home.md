@@ -1,5 +1,6 @@
 Programming-Stories wiki
 
 Contents
-* Introduction
+* [Introduction](https://github.com/jlinhoff/Programming-Stories/wiki/Introduction)
+* [Development Environment](https://github.com/jlinhoff/Programming-Stories/wiki/DevelopmentEnvironment)
 
