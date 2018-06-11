@@ -13,7 +13,7 @@ All said, the biggest issue was the lack of a debugger.
 ### No Debugger
 Development slows down without a debugger. Much more thought has to go into programming. Debugging becomes difficult. Code quality goes down. It's baffling that there are projects and professionals that don't use debuggers.
 
-In my own projects, with debuggers, I step through every line of code I write. I test my assumptions. I inspect variables. This always improves my code.
+In my own projects, I always use a debugger. I step through every line of code I write. I test my assumptions. I inspect variables. This always improves my code.
 
 I don't litter my code with print statements where I think I will need them at compile time only to wish I had added a different print statement.
 
